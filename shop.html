@@ -2,257 +2,295 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Vrindavan Coffee House</title>
 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Shop | Vrindavan Coffee House</title>
-
-  <link rel="stylesheet" href="css/style.css">
-
-  <link rel="stylesheet" href="css/shop.css">
-
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
 </head>
-
 
 <body>
 
-
 <header class="navbar">
+    <div class="logo">
+        <a href="index.html">
+            <img src="images/logo.png" alt="Vrindavan Coffee House">
+        </a>
+    </div>
 
-  <div class="logo">
-    <img src="images/logo.png" alt="Vrindavan Coffee House Logo">
-  </div>
-
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="shop.html">Shop</a>
-    <a href="index.html#about">Our Story</a>
-    <a href="index.html#contact">Contact</a>
-    <a href="cart.html">🛒 Cart <span id="cart-count">0</span></a>
-  </nav>
-
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="index.html#about">Our Story</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="cart.html" class="cart-link">
+            🛒 Cart <span id="cart-count">0</span>
+        </a>
+    </nav>
 </header>
 
+<!-- SHOP HERO -->
 
 <section class="shop-hero">
+    <div class="shop-hero-content">
+        <h1>Our Coffee Collection</h1>
 
-  <h1>Our Coffee Collection</h1>
+        <p>
+            Discover handcrafted South Indian filter coffee,
+            premium roasted beans and create your own signature blend.
+        </p>
+    </div>
+</section>
 
-  <p>
-    Discover our signature blends or create a custom coffee crafted to your taste.
-  </p>
+<!-- WHY CHOOSE US -->
+
+<section class="why-shop">
+
+    <h2>Why Choose Vrindavan Coffee House?</h2>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            🌱
+            <h3>Freshly Roasted</h3>
+            <p>Every batch is freshly prepared for maximum aroma.</p>
+        </div>
+
+        <div class="why-card">
+            ☕
+            <h3>Authentic Taste</h3>
+            <p>Traditional South Indian filter coffee experience.</p>
+        </div>
+
+        <div class="why-card">
+            🫘
+            <h3>Premium Beans</h3>
+            <p>Quality Arabica and Robusta sourced with care.</p>
+        </div>
+
+        <div class="why-card">
+            ❤️
+            <h3>Custom Blends</h3>
+            <p>Create your own coffee exactly the way you love it.</p>
+        </div>
+
+    </div>
 
 </section>
 
+<!-- FILTER COFFEE -->
 
+<section id="filter-coffee" class="product-section">
 
-<section id="filter-coffee" class="coffee-builder">
+    <h2>☕ Filter Coffee Powder</h2>
 
+    <p class="section-subtitle">
+        Choose from our signature blends or create your own.
+    </p>
 
-<h2>☕ Filter Coffee Powder</h2>
+    <div class="product-grid"><!-- Classic Blend -->
 
+<div class="product-card">
 
-<img src="images/powder.jpg" alt="Filter Coffee Powder">
+    <span class="badge bestseller">🏆 Best Seller</span>
 
+    <img src="images/powder.jpg" alt="Classic Blend">
 
-<p>
-  Customize your coffee and chicory ratio.
-  No roast selection needed.
-</p>
+    <h3>Classic Blend</h3>
 
+    <p class="ratio">60% Coffee • 40% Chicory</p>
 
-<div class="options">
+    <p class="description">
+        Traditional South Indian filter coffee with a smooth,
+        balanced taste.
+    </p>
 
-<label>
-Coffee Percentage
-</label>
+    <p class="recommend">
+        <strong>Recommended For:</strong><br>
+        Everyday authentic filter coffee lovers.
+    </p>
 
-<select id="coffee-percent">
+    <label>Pack Size</label>
 
-<option value="100">100% Coffee</option>
-<option value="90">90% Coffee</option>
-<option value="80">80% Coffee</option>
-<option value="70" selected>70% Coffee</option>
-<option value="60">60% Coffee</option>
-<option value="50">50% Coffee</option>
+    <select class="pack-size">
+        <option value="250">250 g - ₹165</option>
+        <option value="500">500 g - ₹330</option>
+        <option value="1000">1 kg - ₹660</option>
+    </select>
 
-</select>
+    <div class="quantity-box">
+        <button class="qty-minus">−</button>
+        <span class="qty">1</span>
+        <button class="qty-plus">+</button>
+    </div>
 
-
-<label>
-Quantity
-</label>
-
-<select id="powder-quantity">
-
-<option value="0.25">250g</option>
-<option value="0.5" selected>500g</option>
-<option value="1">1 Kg</option>
-
-</select>
-
-
-<h3>
-Price: ₹<span id="powder-price">450</span>
-</h3>
-
-
-<button class="btn" onclick="addPowderToCart()">
-Add Filter Coffee To Cart
-</button>
-
+    <button class="btn add-cart">
+        🛒 Add to Cart
+    </button>
 
 </div>
 
-</section><section id="coffee-beans" class="coffee-builder">
+<!-- Strong Blend -->
 
+<div class="product-card">
 
-<h2>🫘 Roasted Coffee Beans</h2>
+    <span class="badge popular">⭐ Most Popular</span>
 
+    <img src="images/powder.jpg" alt="Strong Blend">
 
-<img src="images/beans.jpg" alt="Roasted Coffee Beans">
+    <h3>Strong Blend</h3>
 
+    <p class="ratio">70% Coffee • 30% Chicory</p>
 
-<p>
-  Select your beans, roast style, and quantity
-  to create your perfect coffee.
-</p>
+    <p class="description">
+        Rich aroma with a stronger coffee flavour and
+        perfectly balanced body.
+    </p>
 
+    <p class="recommend">
+        <strong>Recommended For:</strong><br>
+        Customers who enjoy a richer everyday coffee.
+    </p>
 
+    <label>Pack Size</label>
 
-<div class="options">
+    <select class="pack-size">
+        <option value="250">250 g - ₹180</option>
+        <option value="500">500 g - ₹360</option>
+        <option value="1000">1 kg - ₹720</option>
+    </select>
 
+    <div class="quantity-box">
+        <button class="qty-minus">−</button>
+        <span class="qty">1</span>
+        <button class="qty-plus">+</button>
+    </div>
 
-<label>
-Bean Type
-</label>
+    <button class="btn add-cart">
+        🛒 Add to Cart
+    </button>
 
+</div><!-- Premium Blend -->
 
-<select id="bean-type">
+<div class="product-card">
 
-<option value="arabica">Arabica</option>
-<option value="robusta">Robusta</option>
-<option value="custom">Custom Mix</option>
+    <span class="badge premium">👑 Premium Choice</span>
 
-</select>
+    <img src="images/powder.jpg" alt="Premium Blend">
 
+    <h3>Premium Blend</h3>
 
+    <p class="ratio">80% Coffee • 20% Chicory</p>
 
-<div id="custom-mix" style="display:none;">
+    <p class="description">
+        Bold aroma, rich flavour and a smooth finish for coffee lovers.
+    </p>
 
+    <p class="recommend">
+        <strong>Recommended For:</strong><br>
+        Those who enjoy a stronger, more aromatic cup.
+    </p>
 
-<label>
-Arabica Percentage
-</label>
+    <label>Pack Size</label>
 
+    <select class="pack-size">
+        <option value="250">250 g - ₹195</option>
+        <option value="500">500 g - ₹390</option>
+        <option value="1000">1 kg - ₹780</option>
+    </select>
 
-<select id="arabica-percent">
+    <div class="quantity-box">
+        <button class="qty-minus">−</button>
+        <span class="qty">1</span>
+        <button class="qty-plus">+</button>
+    </div>
 
-<option value="50">50%</option>
-<option value="60">60%</option>
-<option value="70">70%</option>
-<option value="80">80%</option>
-
-</select>
-
-
-<label>
-Robusta Percentage
-</label>
-
-
-<select id="robusta-percent">
-
-<option value="50">50%</option>
-<option value="40">40%</option>
-<option value="30">30%</option>
-<option value="20">20%</option>
-
-</select>
-
-
-</div>
-
-
-
-
-<label>
-Roast Level
-</label>
-
-
-<select id="roast">
-
-<option>Light Roast</option>
-<option selected>Medium Roast</option>
-<option>Dark Roast</option>
-
-</select>
-
-
-
-
-<label>
-Quantity
-</label>
-
-
-<select id="bean-quantity">
-
-<option value="0.25">250g</option>
-<option value="0.5" selected>500g</option>
-<option value="1">1 Kg</option>
-
-</select>
-
-
-
-
-<h3>
-Price: ₹<span id="bean-price">900</span>
-</h3>
-
-
-
-<button class="btn" onclick="addBeansToCart()">
-Add Coffee Beans To Cart
-</button>
-
+    <button class="btn add-cart">🛒 Add to Cart</button>
 
 </div>
 
+<!-- Pure Coffee -->
 
-</section><section class="coffee-note">
+<div class="product-card">
 
-  <h2>Freshly Crafted For You</h2>
+    <span class="badge pure">💯 Pure Coffee</span>
 
-  <p>
-    Every order is prepared according to your selected blend,
-    quantity, and preference. Enjoy the authentic aroma of
-    South Indian coffee at home.
-  </p>
+    <img src="images/powder.jpg" alt="Pure Coffee">
+
+    <h3>Pure Coffee</h3>
+
+    <p class="ratio">100% Coffee</p>
+
+    <p class="description">
+        No chicory. Just pure premium coffee with natural aroma and flavour.
+    </p>
+
+    <p class="recommend">
+        <strong>Recommended For:</strong><br>
+        Coffee purists who prefer no chicory.
+    </p>
+
+    <label>Pack Size</label>
+
+    <select class="pack-size">
+        <option value="250">250 g - ₹225</option>
+        <option value="500">500 g - ₹450</option>
+        <option value="1000">1 kg - ₹900</option>
+    </select>
+
+    <div class="quantity-box">
+        <button class="qty-minus">−</button>
+        <span class="qty">1</span>
+        <button class="qty-plus">+</button>
+    </div>
+
+    <button class="btn add-cart">🛒 Add to Cart</button>
+
+</div>
+
+<!-- Custom Blend -->
+
+<div class="product-card custom-card">
+
+    <h3>✨ Create Your Own Blend</h3>
+
+    <p>Create your perfect coffee by choosing your own coffee and chicory ratio.</p>
+
+    <label>Coffee (%)</label>
+    <select id="coffeePercent">
+        <option>50</option>
+        <option>60</option>
+        <option>70</option>
+        <option>80</option>
+        <option>90</option>
+        <option selected>100</option>
+    </select>
+
+    <label>Chicory (%)</label>
+    <input type="text" id="chicoryPercent" value="0" readonly>
+
+    <label>Pack Size</label>
+    <select id="customPackSize">
+        <option value="250">250 g</option>
+        <option value="500">500 g</option>
+        <option value="1000">1 kg</option>
+    </select>
+
+    <div class="quantity-box">
+        <button class="qty-minus">−</button>
+        <span class="qty">1</span>
+        <button class="qty-plus">+</button>
+    </div>
+
+    <p class="live-price">
+        Price: <strong id="customBlendPrice">₹225</strong>
+    </p>
+
+    <button class="btn add-cart">🛒 Add to Cart</button>
+
+</div>
+
+</div>
 
 </section>
-
-
-
-<footer>
-
-  <img src="images/logo.png" alt="Vrindavan Coffee House Logo">
-
-  <p>
-    © 2026 Vrindavan Coffee House.
-    Crafted with tradition and passion.
-  </p>
-
-</footer>
-
-
-
-<script src="js/shop.js"></script>
-
-</body>
-
-</html>
