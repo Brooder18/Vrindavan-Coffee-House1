@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Shop | Vrindavan Coffee House</title>
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="css/shop.css">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+  <div class="logo">
+    <img src="images/logo.png" alt="Vrindavan Coffee House Logo">
+  </div>
+
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="index.html#about">Our Story</a>
+    <a href="index.html#contact">Contact</a>
+    <a href="cart.html">🛒 Cart <span id="cart-count">0</span></a>
+  </nav>
+
+</header>
+
+
+<section class="shop-hero">
+
+  <h1>Our Coffee Collection</h1>
+
+  <p>
+    Discover our signature blends or create a custom coffee crafted to your taste.
+  </p>
+
+</section>
+
+
+
+<section id="filter-coffee" class="coffee-builder">
+
+
+<h2>☕ Filter Coffee Powder</h2>
+
+
+<img src="images/powder.jpg" alt="Filter Coffee Powder">
+
+
+<p>
+  Customize your coffee and chicory ratio.
+  No roast selection needed.
+</p>
+
+
+<div class="options">
+
+<label>
+Coffee Percentage
+</label>
+
+<select id="coffee-percent">
+
+<option value="100">100% Coffee</option>
+<option value="90">90% Coffee</option>
+<option value="80">80% Coffee</option>
+<option value="70" selected>70% Coffee</option>
+<option value="60">60% Coffee</option>
+<option value="50">50% Coffee</option>
+
+</select>
+
+
+<label>
+Quantity
+</label>
+
+<select id="powder-quantity">
+
+<option value="0.25">250g</option>
+<option value="0.5" selected>500g</option>
+<option value="1">1 Kg</option>
+
+</select>
+
+
+<h3>
+Price: ₹<span id="powder-price">450</span>
+</h3>
+
+
+<button class="btn" onclick="addPowderToCart()">
+Add Filter Coffee To Cart
+</button>
+
+
+</div>
+
+</section><section id="coffee-beans" class="coffee-builder">
+
+
+<h2>🫘 Roasted Coffee Beans</h2>
+
+
+<img src="images/beans.jpg" alt="Roasted Coffee Beans">
+
+
+<p>
+  Select your beans, roast style, and quantity
+  to create your perfect coffee.
+</p>
+
+
+
+<div class="options">
+
+
+<label>
+Bean Type
+</label>
+
+
+<select id="bean-type">
+
+<option value="arabica">Arabica</option>
+<option value="robusta">Robusta</option>
+<option value="custom">Custom Mix</option>
+
+</select>
+
+
+
+<div id="custom-mix" style="display:none;">
+
+
+<label>
+Arabica Percentage
+</label>
+
+
+<select id="arabica-percent">
+
+<option value="50">50%</option>
+<option value="60">60%</option>
+<option value="70">70%</option>
+<option value="80">80%</option>
+
+</select>
+
+
+<label>
+Robusta Percentage
+</label>
+
+
+<select id="robusta-percent">
+
+<option value="50">50%</option>
+<option value="40">40%</option>
+<option value="30">30%</option>
+<option value="20">20%</option>
+
+</select>
+
+
+</div>
+
+
+
+
+<label>
+Roast Level
+</label>
+
+
+<select id="roast">
+
+<option>Light Roast</option>
+<option selected>Medium Roast</option>
+<option>Dark Roast</option>
+
+</select>
+
+
+
+
+<label>
+Quantity
+</label>
+
+
+<select id="bean-quantity">
+
+<option value="0.25">250g</option>
+<option value="0.5" selected>500g</option>
+<option value="1">1 Kg</option>
+
+</select>
+
+
+
+
+<h3>
+Price: ₹<span id="bean-price">900</span>
+</h3>
+
+
+
+<button class="btn" onclick="addBeansToCart()">
+Add Coffee Beans To Cart
+</button>
+
+
+</div>
+
+
+</section><section class="coffee-note">
+
+  <h2>Freshly Crafted For You</h2>
+
+  <p>
+    Every order is prepared according to your selected blend,
+    quantity, and preference. Enjoy the authentic aroma of
+    South Indian coffee at home.
+  </p>
+
+</section>
+
+
+
+<footer>
+
+  <img src="images/logo.png" alt="Vrindavan Coffee House Logo">
+
+  <p>
+    © 2026 Vrindavan Coffee House.
+    Crafted with tradition and passion.
+  </p>
+
+</footer>
+
+
+
+<script src="js/shop.js"></script>
+
+</body>
+
+</html>
